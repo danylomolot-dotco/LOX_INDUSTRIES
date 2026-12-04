@@ -1,0 +1,64 @@
+h1,
+h2,
+p {
+  color: #e4ba00;
+}
+
+body {
+  background: linear-gradient(to bottom, rgb(0, 187, 72), rgb(0, 80, 11));
+}
+
+.hero-tittle {
+  font-size: 128px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-about {
+  font-size: 32px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.title {
+  font-size: 64px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.fotter-number,
+.address-link {
+  text-decoration: none;
+}
+ul {
+  list-style-type: none;
+}
+.acent {
+  color: red;
+}
+
+.igor {
+  color: rgb(255, 81, 110);
+}
+.atrem {
+  color: lightblue;
+}
+.founder-menu {
+  font-size: 32px;
+}
+.img-founder {
+  display: flex;
+  padding: 30px;
+  width: 250px;
+  height: 250px;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
